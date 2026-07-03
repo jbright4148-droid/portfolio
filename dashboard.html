@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Task Planner | Dashboard</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar"></div></div>
+        <header class="header-sticky">
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="logo">Gamliel Nonom Dawah</div>
+            <button class="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="dashboard.html" class="nav-link">Planner</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="padding-top:3rem;">
+        <h2 class="section-title">Academic Planner Dashboard</h2>
+
+        <div class="grid-4" style="margin-bottom: 3rem;">
+            <div class="stat-card" style="background-color: white;"><span class="stat-count" id="totalTasksCount">0</span><p>Total Milestones</p></div>
+            <div class="stat-card" style="background-color: white;"><span class="stat-count" id="completedTasksCount">0</span><p>Completed Operations</p></div>
+            <div class="stat-card" style="background-color: white;"><span class="stat-count" id="pendingTasksCount">0</span><p>Pending Review</p></div>
+            <div class="stat-card" style="background-color: var(--clr-mustard);"><i class="fas fa-bolt"></i><p>Streak Enabled</p></div>
+        </div>
+
+        <div class="dashboard-grid">
+    <div class="todo-card">
+        <h3>Task Matrix Processor</h3>
+        <form id="taskForm">
+            <input type="text" id="taskName" class="form-control" placeholder="Define task target identifier name..." required="">
+            
+            <select id="taskPriority" class="form-control" aria-label="Priority Urgency Level Selection">
+                <option value="low">Low Priority</option>
+                <option value="medium">Medium Priority</option>
+                <option value="high">High Priority</option>
+                <option value="urgent">Urgent Processing</option>
+            </select>
+            
+            <input type="date" id="taskDate" class="form-control" required="" aria-label="Task Execution Limit Timeline Date">
+            
+            <button type="submit" class="btn btn-primary"><i class="fas fa-plus"></i> Queue</button>
+        </form>
+
+        <div id="taskListContainer"></div>
+    </div>
+
+    <div class="chart-card">
+        <h3>Completion Analytics</h3>
+        <div class="chart-container">
+            <canvas id="progressChart"></canvas>
+        </div>
+        
+        <div class="notes-wrapper">
+            <h4>Quick Notes Notebook</h4>
+            <textarea class="form-control" rows="4" placeholder="Capture analytical observations..." aria-label="Quick Scratchpad Notes Space"></textarea>
+        </div>
+    </div>
+</div>
+    </main>
+
+    <button class="fab-btn" aria-label="Return to top elevation location"><i class="fas fa-arrow-up"></i></button>
+    <footer><p>&copy; 2026 Gamliel Nonom Dawah. Built for Miva Open University COS 106 Term Assignment.</p></footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/dashboard.js"></script>
+</body>
+</html>

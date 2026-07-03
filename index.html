@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamaliel Nonom Dawah | Student Portfolio Home Page</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar"></div></div>
+
+    <header class="header-sticky">
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="logo">Gamaliel Nonom Dawah</div>
+            <button class="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="dashboard.html" class="nav-link">Planner</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-label="Introduction Banner">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="container hero-grid">
+                <div>
+                    <h1>Welcome<span class="gradient-text"> to my digital portfolio!</span></h1>
+                    <p class="hero-subtext" id="typing-text3">I'm Gamaliel Nonom Dawah, a Cyber Security student at MIVA Open University who enjoys learning, building, and solving problems through technology. Here, you'll find my academic achievements, personal projects, technical skills, and the milestones that continue to shape my journey toward a career in cybersecurity.</p>
+                    <div class="btn-group">
+                        <a href="projects.html" class="btn btn-primary">Explore My Work <i class="fas fa-arrow-right"></i></a>
+                        <a href="dashboard.html" class="btn btn-secondary">View Dashboard</a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <img src="profile.jpeg" alt="Gamaliel Nonom Dawah Portrait Picture" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+
+        <section class="container" aria-label="Bigography and Academic Background">
+            <h2 class="section-title">A Brief Biography Of Me</h2>
+                             <blockquote>
+                        <p style="font-family: var(--ff-heading); font-size: 1.5rem; font-style: italic;">
+                            What excites me most about technology is that there's always something new to discover.
+                        </p>
+                    </blockquote>
+                    <p>I've always been fascinated by how technology works beneath the surface. While most people interact with websites and applications, I'm curious about the systems, security, and infrastructure that keep them running. That curiosity led me to explore web development, cybersecurity, and cloud computing, where I'm constantly learning how to build digital solutions that are both functional and secure.</p>
+        </section>
+
+        <section class="container" aria-label="Personal Statement and Media Context">
+            <div class="grid-2">
+                <div>
+                    <h3>My Mission Statement</h3>
+                    <p>I am committed to leveraging technology to create innovative solutions that make a positive impact on society. My goal is to continuously learn and grow as a professional, contributing to the advancement of cybersecurity and software development.</p>
+                </div>
+                <div>
+                    <div class="audio-card">
+                        <h3><i class="fas fa-volume-up"></i> Audio Presentation Briefing</h3>
+                        <p>Listen to a short summary about my semester milestones and timeline goals.</p>
+                        <audio controls style="width:100%;">
+                            <source src="assets/audio/intro.mp3" type="audio/mpeg">
+                            Your browser does not support the audio context.
+                        </audio>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button class="fab-btn" aria-label="Return to top elevation location"><i class="fas fa-arrow-up"></i></button>
+
+    <footer>
+        <p>&copy; Gamliel Nonom Dawah. Built for Miva Open University COS 106 Term Assignment.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script>
+        // Typing Animation Sequence Implementation Effect
+        const phrases = ["B.Sc. Computer Science Student", "Creative Web Developer", "UI/UX Designer"];
+        let i = 0, j = 0, currentStr = '', isDeleting = false;
+        function type() {
+            let currentWord = phrases[i];
+            if(isDeleting) {
+                currentStr = currentWord.substring(0, j-1);
+                j--;
+            } else {
+                currentStr = currentWord.substring(0, j+1);
+                j++;
+            }
+            document.getElementById('typing-text').textContent = currentStr;
+            let typeSpeed = 100;
+            if(isDeleting) typeSpeed /= 2;
+            if(!isDeleting && j === currentWord.length) {
+                typeSpeed = 2000;
+                isDeleting = true;
+            } else if(isDeleting && j === 0) {
+                isDeleting = false;
+                i = (i + 1) % phrases.length;
+                typeSpeed = 500;
+            }
+            setTimeout(type, typeSpeed);
+        }
+        document.addEventListener('DOMContentLoaded', () => setTimeout(type, 500));
+    </script>
+</body>
+</html>

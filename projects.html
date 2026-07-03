@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamliel Nonom Dawah - Projects</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .search-box { width: 100%; max-width: 400px; margin: 0 auto 2rem; display: block; }
+        .project-card { background: white; border: 2px solid var(--clr-text-navy); border-radius: var(--border-radius); overflow: hidden; transition: var(--transition-smooth); position: relative; }
+        .project-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+        .project-thumb { width:100%; height:200px; object-fit:cover; background:#D4A5A5; }
+        .project-details { padding:1.5rem; }
+        .badge { display:inline-block; padding:0.2rem 0.6rem; border-radius:12px; font-size:0.8rem; font-weight:700; margin-right:0.4rem; background: var(--clr-bg-sage); color: white; }
+    </style>
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar"></div></div>
+        <header class="header-sticky">
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="logo">Gamliel Nonom Dawah</div>
+            <button class="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="dashboard.html" class="nav-link">Planner</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="padding-top:3rem;">
+        <h2 class="section-title">My Projects</h2>
+
+        <input type="text" id="projectSearch" class="form-control search-box" placeholder="Search by tech stack or name...">
+
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All Repositories</button>
+            <button class="filter-btn" data-filter="utility">Utilities</button>
+            <button class="filter-btn" data-filter="design">Design Architecture</button>
+            <button class="filter-btn" data-filter="analytics">Data Analytics</button>
+        </div>
+
+        <div class="grid-3" id="projectsGrid"></div>
+    </main>
+
+    <button class="fab-btn" aria-label="Return to top elevation location"><i class="fas fa-arrow-up"></i></button>
+    <footer><p>&copy; 2026 Gamaliel Nonom Dawah. Built for MIVA Open University COS 106 Term Assignment.</p></footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/projects.js"></script>
+</body>
+</html>

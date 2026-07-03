@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Gamliel Nonom Dawah</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .skill-bar-outer { background: #E2E8F0; border-radius: 10px; height: 12px; margin-bottom: 1.5rem; overflow: hidden; }
+        .skill-bar-inner { background: var(--clr-accent-terracotta); height: 100%; width: 0%; transition: width 1.5s ease-out; }
+        .hobby-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; text-align: center; }
+        .hobby-card { background: white; border: 2px solid var(--clr-text-navy); padding: 1.5rem; border-radius: var(--border-radius); transition: var(--transition-smooth); }
+        .hobby-card:hover { transform: scale(1.05); background: var(--clr-bg-sage); color: white; }
+    </style>
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar"></div></div>
+        <header class="header-sticky">
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="logo">Gamaliel Nonom Dawah</div>
+            <button class="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="dashboard.html" class="nav-link">Planner</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="wave-divider" style="background-color: var(--clr-bg-sage);">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" style="fill: var(--clr-bg-cream);"></path>
+            </svg>
+        </div>
+
+        <section class="container">
+            <h2 class="section-title">My Journey & Background</h2>
+            <div class="grid-2">
+                <div>
+                    <p>I am currently pursuing my Bachelor's Degree in Cyber Security at MIVA Open University. What started as a curiosity about how technology works has grown into a passion for building websites, exploring cybersecurity, and understanding cloud technologies. I enjoy learning by creating projects, earning industry certifications, and constantly challenging myself to improve. </p>
+                    <p>My goal is to become a cybersecurity professional who develops secure, reliable, and innovative solutions that make a meaningful impact.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <section class="container" id="skills-section">
+            <h2 class="section-title">Technical Skills Profile</h2>
+            <div style="max-width: 700px; margin: 0 auto;">
+                <label>HTML5 / CSS3 (Expert)</label>
+                <div class="skill-bar-outer"><div class="skill-bar-inner" data-progress="95%"></div></div>
+                
+                <label>JavaScript ES6+ (Proficient)</label>
+                <div class="skill-bar-outer"><div class="skill-bar-inner" data-progress="85%"></div></div>
+                
+                <label>Python Programming (Intermediate)</label>
+                <div class="skill-bar-outer"><div class="skill-bar-inner" data-progress="70%"></div></div>
+                
+                <label>Cloud Computing (Proficient)</label>
+                <div class="skill-bar-outer"><div class="skill-bar-inner" data-progress="80%"></div></div>
+            </div>
+        </section>
+
+        <section style="background-color: rgba(126,182,155,0.1);">
+            <div class="timeline-item left">
+    <div class="timeline-content">
+        <h4>2026: Google Cybersecurity Professional Certificate</h4>
+        <p>Strengthened my understanding of cybersecurity fundamentals, network defense, threat detection, risk management, and security operations through hands-on labs and practical scenarios.</p>
+    </div>
+</div>
+
+<div class="timeline-item right">
+    <div class="timeline-content">
+        <h4>2025: TryHackMe Learning Journey</h4>
+        <p>Completed practical cybersecurity learning paths covering Linux, networking, web application security, and ethical hacking while gaining hands-on experience in solving real-world security challenges.</p>
+    </div>
+</div>
+
+<div class="timeline-item left">
+    <div class="timeline-content">
+        <h4>2024: Cisco Networking Academy – Introduction to Cybersecurity</h4>
+        <p>This certification introduced me to the core principles of cybersecurity, including cyber threats, online safety, and the importance of protecting digital systems and information.</p>
+    </div>
+</div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">Interests & Hobbies</h2>
+            <div class="hobby-grid">
+                <div class="hobby-card"><i class="fas fa-camera fa-2x"></i><p>Photography</p></div>
+                <div class="hobby-card"><i class="fas fa-utensils fa-2x"></i><p>Culinary Arts</p></div>
+                <div class="hobby-card"><i class="fas fa-book-journal-whills fa-2x"></i><p>Fantasy Novels</p></div>
+                <div class="hobby-card"><i class="fas fa-spa fa-2x"></i><p>Watch BlockBuster Movies</p></div>
+            </div>
+        </section>
+    </main>
+
+    <button class="fab-btn" aria-label="Return to top elevation location"><i class="fas fa-arrow-up"></i></button>
+    <footer><p>&copy; 2026 Gamaliel Nonom Dawah. Built for Miva Open University COS 106 Term Assignment.</p></footer>
+
+    <script src="scripts/main.js"></script>
+    <script>
+        // Scroll Triggered Skill Loading System Execution Loop
+        window.addEventListener('scroll', () => {
+            const section = document.getElementById('skills-section');
+            if(!section) return;
+            const position = section.getBoundingClientRect();
+            if(position.top < window.innerHeight && position.bottom >= 0) {
+                document.querySelectorAll('.skill-bar-inner').forEach(bar => {
+                    bar.style.width = bar.getAttribute('data-progress');
+                });
+            }
+        });
+    </script>
+</body>
+</html>

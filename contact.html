@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="progress-container"><div class="progress-bar"></div></div>
+       <header class="header-sticky">
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="logo">Gamliel Nonom Dawah</div>
+            <button class="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="dashboard.html" class="nav-link">Planner</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" style="padding-top:3rem;">
+        <h2 class="section-title">Get In Touch</h2>
+        
+        <div class="grid-2">
+            <div>
+                <h3>Connect With Me</h3>
+                <p>Reach out directly via this outlet:</p>
+                <div style="margin:2rem 0; display:grid; gap:1.5rem;">
+                    <div><i class="fas fa-envelope" style="color:var(--clr-accent-terracotta);"></i> <a href="mailto:gamliel.dawah@university.edu">gamliel.dawah@university.edu</a></div>
+                    <div><i class="fab fa-github"></i> <a href="https://github.com/gamlieldawah" target="_blank">github.com/gamlieldawah</a></div>
+                    <div><i class="fab fa-linkedin" style="color:var(--clr-sky);"></i> <a href="https://linkedin.com/in/gamlieldawah" target="_blank">linkedin.com/in/gamlieldawah</a></div>
+                    <div><i class="fas fa-map-location-dot" style="color:var(--clr-olive);"></i> Lagos, NG</div>
+                </div>
+            </div>
+
+            <div>
+                <form id="contactForm" novalidate style="background:white; border:2px solid var(--clr-text-navy); padding:2rem; border-radius:var(--border-radius);">
+                    <div class="form-group">
+                        <label for="usrName">Name *</label>
+                        <input type="text" id="usrName" class="form-control" required>
+                        <div class="error-msg" id="errName">Name field configuration parameter error. Check characters.</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="usrEmail">Email *</label>
+                        <input type="email" id="usrEmail" class="form-control" required>
+                        <div class="error-msg" id="errEmail">Invalid schema pattern layout matched for email.</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="usrPhone">Phone Number (Digits Only) *</label>
+                        <input type="text" id="usrPhone" class="form-control" required>
+                        <div class="error-msg" id="errPhone">Telephone string input mapping contains invalid non-numeric nodes.</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="usrMsg">Message  *</label>
+                        <textarea id="usrMsg" class="form-control" rows="5" required></textarea>
+                        <div class="error-msg" id="errMsg">Payload content stream length bounds error context anomaly.</div>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+                        <i class="fas fa-paper-plane"></i> Submit Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <div class="toast-box" id="successToast">
+        <i class="fas fa-circle-check" style="color:var(--clr-mustard); font-size:1.5rem;"></i>
+        <div>
+            <strong>Message Submitted!</strong>
+            <p style="margin:0; font-size:0.85rem;">Your message has been received and will be addressed shortly.</p>
+        </div>
+    </div>
+
+    <button class="fab-btn" aria-label="Return to top elevation location"><i class="fas fa-arrow-up"></i></button>
+    <footer><p>&copy; 2026 Gamliel Nonom Dawah. Built for Miva Open University COS 106 Term Assignment.</p></footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/contact.js"></script>
+</body>
+</html>
